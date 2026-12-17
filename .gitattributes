@@ -1,0 +1,6 @@
+* text=auto
+*.cmd text eol=crlf
+*.scs binary
+*.addon64 binary
+*.dll binary
+*.png binary
