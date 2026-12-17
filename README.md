@@ -53,6 +53,12 @@ CurvePilot estimates comfortable cornering speeds for ETS2 coaches and displays 
 | [docs/](docs/) | 玩家指南、构建说明和预览图 |
 | [licenses/](licenses/) | 第三方组件许可声明 |
 
-## 项目说明
+## 使用与分享
 
-本项目为非官方玩家工具。项目源码公开，暂未指定开源许可证。第三方组件的许可说明见 [licenses](licenses/)。
+CurvePilot 是非官方玩家工具，源码公开，限非商业使用。详见 [CurvePilot 非商业使用许可协议 1.0](LICENSE.md) 和[第三方许可](licenses/)。
+
+- 可以免费使用、修改、转载和发布非商业改版。自用修改无需公开。
+- 转载须署名 **WalkinDream05**、附上[原仓库链接](https://github.com/WalkinDream05/CurvePilot)，并保留许可和版权声明。发布改版还须标明改动、注明非官方版本，并公开改动源码或完整补丁。
+- 视频和直播可以获得平台分成和自愿打赏。未经授权，不得出售模组、设置付费下载或捆绑销售。
+
+**[License](LICENSE.md)** · Non-commercial use, modification and free redistribution are allowed with attribution, a link to the original repository and the license notices. Published modifications must be identified and their source changes made public. Video and livestream revenue sharing and voluntary tips are allowed. Charging for the mod is prohibited.

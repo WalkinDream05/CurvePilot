@@ -12,7 +12,9 @@ python3.12 -m pip install --target ..\packdeps pyinstaller==6.22.3 Pillow==13.0.
 .\scripts\build.cmd
 ~~~
 
-打包脚本依次调用 scripts/compile.cmd、scripts/icon.py 和 PyInstaller。临时文件集中在 build/，可运行程序位于 build/dist/CurvePilot/CurvePilot.exe。分发时保留整个 CurvePilot 文件夹，附上 docs/使用说明.md 与 licenses/。Pillow 只用于生成图标。
+打包脚本依次调用 scripts/compile.cmd、scripts/icon.py、PyInstaller 和 scripts/package_docs.py。临时文件集中在 build/，可运行程序位于 build/dist/CurvePilot/CurvePilot.exe。Pillow 只用于生成图标。
+
+构建结果自动附带 LICENSE.md、使用说明.md 和 licenses/。再发布时保留整个 CurvePilot 文件夹，并遵守[项目许可](../LICENSE.md)。发布修改版还需注明修改内容并公开改动源码或完整补丁。
 
 ## 文件与依赖
 

@@ -10,4 +10,6 @@ python3.12 -m PyInstaller -y --clean --log-level WARN --noconsole --onedir --nam
   --add-data "%CD%\assets;assets" --add-data "%CD%\build\cp.ico;." ^
   --hidden-import clickhouse_cityhash.cityhash --hidden-import cityhash ^
   --icon="%CD%\build\cp.ico" src\app.py
+if errorlevel 1 exit /b 1
+python3.12 -B scripts\package_docs.py
 exit /b %errorlevel%
