@@ -1,10 +1,10 @@
 """Build an offline, per-installation coach mod. SCS game assets never enter the release."""
 import io,struct,zipfile,hashlib,math
-from pathlib import Path
+from resources import ASSETS
 from junctions import files,read,ShortHash,LongHash,token
 
 NAME='CurvePilot_Coaches_07.scs'
-TEMPLATE=Path(__file__).resolve().parent/'assets/CurvePilot_MAN_Glass_03.scs'
+TEMPLATE=ASSETS/'CurvePilot_MAN_Glass_03.scs'
 BASE='vehicle/bus/cp_glass03/'
 FLEET={
     'man_lions_24':(('121h4','139h6'),'a018d4ee95a639be2fd87a4c3f476e1fb5c3485eaea68009d1f2b8338450661f','84998b6c0daa8d5d1b816fb275bab768a73822fc25fd0e3563f8addbcfb9cb45'),

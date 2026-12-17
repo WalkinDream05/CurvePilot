@@ -3,9 +3,7 @@ import struct
 import ctypes as ct
 import time
 
-from pathlib import Path
-
-HERE=Path(__file__).resolve().parent
+from resources import GENERATED
 
 from glass import frame,coords,ARROWS
 from navigator import Navigator
@@ -75,7 +73,7 @@ class Source:
 
 class Renderer:
     def __init__(self):
-        self.api=ct.CDLL(str(HERE/'renderer.dll'))
+        self.api=ct.CDLL(str(GENERATED/'renderer.dll'))
         self.api.paint.argtypes=[ct.c_void_p]+[ct.c_int]*4+[ct.c_void_p,ct.c_int]
         self.api.finish.restype=self.api.releaseFeed.restype=None
         self.out=ct.create_string_buffer(512*256*3)

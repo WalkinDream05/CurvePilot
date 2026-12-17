@@ -1,11 +1,11 @@
 """Perspective route matching on a transient, local ETS2 Route Advisor mask."""
 import ctypes as ct
 from math import sin,cos,hypot
-from roads import HERE
+from resources import NATIVE
 W,H=448,244
 class Reader:
     def __init__(self):
-        self.read_map=ct.CDLL(str(HERE/'map_reader.dll')).read_map
+        self.read_map=ct.CDLL(str(NATIVE/'map_reader.dll')).read_map
         self.read_map.argtypes=[ct.c_uint32,ct.c_void_p,ct.c_int]
         self.read_map.restype=ct.c_int
         self.buf=ct.create_string_buffer(W*H)

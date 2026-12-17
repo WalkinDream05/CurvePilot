@@ -3,7 +3,7 @@ from pathlib import Path
 import coaches
 import subprocess, os, json, tempfile, hashlib
 from library import BIN,sha,save,valid,documents,GAME
-ASSETS=Path(__file__).resolve().parent/'assets'
+from resources import ASSETS
 RUNTIME='3077d9683d2a567dc86c2d936d817b6e9cb7bdd31f060eb8223f6abd6addc75b'
 MODEL=coaches.NAME
 HASHES={

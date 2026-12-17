@@ -5,7 +5,8 @@ import tkinter as tk
 from tkinter import messagebox, filedialog
 import library as lib
 from install import Install
-from feed import road_lost, Renderer, Source, EMPTY, sample, HERE, packet, FORMAT, Fix, Load
+from feed import road_lost, Renderer, Source, EMPTY, sample, packet, FORMAT, Fix, Load
+from resources import GENERATED
 BG='#09121e'; PANEL='#112032'; TRACK='#22364c'; FG='#edf5ff'; MUTED='#a3b8d0'; ACC='#63ead6'; WARN='#ffc679'
 TITLE='CurvePilot  ·  Coaches  /  0.7.2'
 LIMITS={'height':(-16,16,0),'light':(30,100,100),'zoom':(70,105,100),'comfort':(16,40,33),'look':(200,600,420)}
@@ -64,7 +65,7 @@ class App:
         win.geometry('944x622')
         win.resizable(False,False)
         win.configure(bg=BG)
-        win.iconbitmap(str(HERE/'cp.ico'))
+        win.iconbitmap(str(GENERATED/'cp.ico'))
         win.protocol('WM_DELETE_WINDOW',self.quit)
         win.report_callback_exception=self.exception
         mark=tk.Canvas(win,bg=BG,highlightthickness=0)

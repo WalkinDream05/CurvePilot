@@ -4,6 +4,7 @@ import json
 from math import isfinite
 from math import sin,cos
 from pathlib import Path
+from resources import NATIVE
 
 HERE=Path(__file__).resolve().parent
 
@@ -116,7 +117,7 @@ def read_settings(path):
 
 class Glass:
     def __init__(self,enabled=True,settings=SETTINGS):
-        self.lib=ct.CDLL(str(HERE/'glass.dll'))
+        self.lib=ct.CDLL(str(NATIVE/'glass.dll'))
         self.lib.draw_hud.argtypes=[ct.c_uint32,*ARGS,F,F,F,I]
         self.lib.draw_hud.restype=I
         self.lib.hide_hud.restype=self.lib.close_hud.restype=None

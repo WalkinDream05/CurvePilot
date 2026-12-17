@@ -4,7 +4,7 @@
 
 CurvePilot 根据前方道路的曲率估算过弯建议时速，把方向、距离、路线和 G 力负荷投到驾驶室玻璃上。转动视角时，HUD 会跟着车内的固定位置移动。
 
-[下载 Windows 版 v0.7.2](https://github.com/WalkinDream05/CurvePilot/releases/download/v0.7.2/CurvePilot-0.7.2-Coaches-win64.zip) · [发行说明与 SHA-256](https://github.com/WalkinDream05/CurvePilot/releases/tag/v0.7.2) · [安装与卸载](使用说明.md) · [从源码构建](BUILD.md)
+[下载 Windows 版 v0.7.2](https://github.com/WalkinDream05/CurvePilot/releases/download/v0.7.2/CurvePilot-0.7.2-Coaches-win64.zip) · [发行说明与 SHA-256](https://github.com/WalkinDream05/CurvePilot/releases/tag/v0.7.2) · [安装与卸载](docs/使用说明.md) · [从源码构建](docs/BUILD.md)
 
 | 正常匹配 | 道路暂时失配 |
 |:---:|:---:|
@@ -39,6 +39,19 @@ CurvePilot 根据前方道路的曲率估算过弯建议时速，把方向、距
 ## English
 
 CurvePilot estimates comfortable cornering speeds for ETS2 coaches and displays guidance on an in-cab HUD. Download the **Windows ZIP** under [Releases](https://github.com/WalkinDream05/CurvePilot/releases), extract the entire folder, and run `CurvePilot.exe`. The assistant currently has a Chinese interface. Requires the Coaches DLC, DX11 and ReShade 6.9.0 with full add-on support. Single-player only. The game mod is generated locally from your own files.
+
+## 仓库目录
+
+| 目录 | 内容 |
+| --- | --- |
+| [src/](src/) | 桌面助手、路网解析、速度预测和 HUD 数据。程序入口为 [app.py](src/app.py) |
+| [tests/](tests/) | 9 个测试文件和[测试说明](tests/README.md)，供开发者验证改动 |
+| [scripts/](scripts/) | 编译、打包、测试脚本和图标生成工具 |
+| [native/](native/) | 渲染器、插件的 C++ 源码及 [预编译 DLL](native/bin/) |
+| [assets/](assets/) | 安装器使用的面板模板、遥测和渲染插件 |
+| [model/](model/) | 自制 HUD 面板的模型生成源码 |
+| [docs/](docs/) | 玩家指南、构建说明和预览图 |
+| [licenses/](licenses/) | 第三方组件许可声明 |
 
 ## 项目说明
 
